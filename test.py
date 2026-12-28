@@ -1,1 +1,1 @@
-print("Wassup rohit!! v6")
+print"Wassup rohit!! v6")
